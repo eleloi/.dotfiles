@@ -1,4 +1,5 @@
 sort_order = [
+    "tmux",
     "config", # resulting order: config, tmux, tmuxinator, zoxide
 ]
 
@@ -11,19 +12,23 @@ path = "~/nixos-config/"
 
 [[session]]
 name = "tango"
-path = "~/dev/k8s/src/tango"
+path = "~/dev/k8s/src/tango/project"
 
 [[session]]
 name = "auth"
-path = "~/dev/k8s/src/auth"
+path = "~/dev/k8s/src/auth/project"
 
 [[session]]
 name = "analyst"
-path = "~/dev/k8s/src/analyst"
+path = "~/dev/k8s/src/analyst/project"
+
+[[session]]
+name = "linx"
+path = "~/dev/k8s/src/linx/linx-docs/"
 
 [[session]]
 name = "nipfoto"
-path = "~/dev/k8s/src/nipfoto"
+path = "~/dev/k8s/src/nipfoto/project"
 
 [[session]]
 name = "cgicapps"
@@ -42,5 +47,13 @@ name = "formacio"
 path = "~/dev/k8s/src/namespaces/formacio"
 
 [[session]]
+name = "k8s"
+path = "~/dev/k8s"
+
+[[session]]
 name = "nvim"
 path = "~/.config/nvim"
+
+[[session]]
+name = "pi"
+path = "~/.pi"
