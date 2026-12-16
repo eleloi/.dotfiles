@@ -3,3 +3,4 @@
 .config/jj/repos
 .config/pi/agent/vstack/
 .config/pi/agent/sessions/
+.pi/
